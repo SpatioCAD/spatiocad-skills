@@ -26,4 +26,4 @@ Reference for `colorimetry-lrv-and-ies-lighting` (`IES-*`). Pair with `interior-
 ## 3. Circadian Programming & SpatioCAD `MAX_LOCAL_LIGHTS_3D = 12`
 
 - **Daytime Scene (`spatio_set_environment`)**: Cool sky IBL (`5500–6500K`), warm practicals dimmed (`2700–3000K`) for sculptural contrast.
-- **Evening Scene**: Lower `envPreset` to `"night"` / `"sunset"` and tune local lights (`<= 12` total per scene) to `2700–3000K` with `AE_TARGET_MEDIAN = 0.40`.
+- **Evening Scene**: Lower `envPreset` to `"night"` / `"sunset"` and tune local lights (`<= 12` total per scene) to `2700–3000K` with `AE_TARGET_MEDIAN = 0.46`.

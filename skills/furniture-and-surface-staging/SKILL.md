@@ -40,6 +40,10 @@ Search SpatioCAD's library, place/move/swap furniture semantically, and stage de
 2. `spatio_place_asset(..., autoSurface: true)` (`autoSurfaceLayer` for shelves).
 3. After moving/resizing a host, run `spatio_surface_drop({ handles, toFloor: false })` and verify `elevation_z_mm` via `spatio_get_scene_3d(compact: true)`.
 
+## 3. External Edge MCP Catalog Discovery
+
+- Outside the desktop/web app, query the live regional catalog via Edge MCP (`https://mcp.spatiocad.com/mcp` or `npx -y @spatiocad/mcp`) using `hybrid_search_assets`, `browse_assets`, `list_catalog_facets`, `get_asset`, and `list_asset_packs`.
+
 ## References
 
 - `activate_skill(name="furniture-and-surface-staging", reference="semantic-placement-examples.md")`: JSON recipes for semantic anchors & `surface_snap`.

@@ -23,7 +23,7 @@ skill-tier: specialized
 ## 1. Inspect & Place (`spatio_place_opening`)
 
 1. Inspect `spatio_get_scene_3d(compact: true)` and `spatio_query_entities` for host wall handles, thickness, height, and nearby furniture.
-2. Call `spatio_place_opening`: `kind` (`door|door_entrance|door_double|door_sliding|door_barn|door_portal|open_passage|window|door_balcony|window_hs|arch|wall_niche`), `action` (`update|move|reposition|flip`), `point` `[x, y]` mm, `width` (`300–6000`), `height` (`300–5000`), `sillHeight` (`0–3500`), `swingLeft`/`swingInward`.
+2. Call `spatio_place_opening`: `kind` (`door|door_entrance|door_double|door_sliding|door_barn|door_portal|open_passage|window|door_balcony|balcony_door|window_hs|arch|wall_niche`, where `balcony_door` normalizes to `door_balcony` on `PROJEKT_ARCHITEKTURA_OKNA`), `action` (`update|move|reposition|flip`), `point` `[x, y]` mm, `width` (`300–6000`), `height` (`300–5000`), `sillHeight` (`0–3500`), `swingLeft`/`swingInward`, or `swing` string (`"left"`, `"right"`, `"inward"`, `"outward"`, `"left_inward"`, `"left_outward"`, `"right_inward"`, `"right_outward"`, `"lewe"`, `"prawe"`, `"do_wewnatrz"`, `"na_zewnatrz"`).
 
 ## 2. Sizing & 4 Collision Rules (`mm`)
 

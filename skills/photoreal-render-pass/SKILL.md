@@ -39,6 +39,10 @@ skill-tier: specialized
 
 Preserve **ONLY** walls, openings, mirrors, lamps, and furniture in the anchor (zero hallucinated additions). Pass `sourceJobId` or `sourceResultId` (`fidelityStrength: 0.82–0.92`) and summarize `task`, `model`, `imageSize`, `editInstructions` for HITL approval.
 
+## 4. External Edge MCP Photoreal Tools
+
+- External agents connected to `https://mcp.spatiocad.com/mcp` (`npx -y @spatiocad/mcp`) can call `list_ai_image_models`, `generate_photoreal_image`, and `refine_photoreal_image`, and read the full Edge MCP photoreal guide at resource URI `spatiocad://skills/photoreal-render`.
+
 ## References
 
 - Light budget (`<= 12`): see `interior-lighting`; camera framing: see `camera-framing`.

@@ -27,7 +27,7 @@ skill-tier: specialized
 
 # Lighting, HDRI, Camera & Progressive Render
 
-Cite `interior-lighting` (`LGT-BUD-01` `<= 12` lights, `LGT-EXP-01` `AE_TARGET_MEDIAN = 0.40`), `colorimetry-lrv-and-ies-lighting` (`IES-*`), and `camera-framing` (`CAM-*`).
+Cite `interior-lighting` (`LGT-BUD-01` `<= 12` lights, `LGT-EXP-01` `AE_TARGET_MEDIAN = 0.46`), `colorimetry-lrv-and-ies-lighting` (`IES-*`), and `camera-framing` (`CAM-*`).
 
 ## 1. Local Lights (`spatio_adjust_lights`) & HDRI (`spatio_set_environment`)
 
